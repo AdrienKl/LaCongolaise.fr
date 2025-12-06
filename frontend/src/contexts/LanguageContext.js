@@ -109,6 +109,7 @@ const translations = {
     
     // About
     aboutTitle: 'About Us',
+    menuTitle: 'Our Menu',
     aboutText1: 'Welcome to our family restaurant where authentic Congolese flavors meet the warmth of French hospitality.',
     aboutText2: 'Since our opening, we strive to introduce you to Congolese culinary treasures through dishes prepared with passion and carefully selected ingredients.',
     ourStory: 'Our Story',
