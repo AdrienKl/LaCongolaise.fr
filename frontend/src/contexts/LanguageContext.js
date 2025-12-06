@@ -37,6 +37,7 @@ const translations = {
     
     // About
     aboutTitle: 'À propos de nous',
+    menuTitle: 'Notre carte',
     aboutText1: 'Bienvenue dans notre restaurant familial où les saveurs authentiques du Congo rencontrent la chaleur de l\'hospitalité française.',
     aboutText2: 'Depuis notre ouverture, nous nous efforçons de vous faire découvrir les richesses culinaires congolaises à travers des plats préparés avec passion et des ingrédients soigneusement sélectionnés.',
     ourStory: 'Notre Histoire',
