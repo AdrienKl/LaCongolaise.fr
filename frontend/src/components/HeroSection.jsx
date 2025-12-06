@@ -24,8 +24,8 @@ export const HeroSection = ({ stats }) => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1725393325387-07f0d4951528?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxjb25nb2xlc2UlMjBmb29kJTIwZnVmdSUyMHBsYW50YWlucyUyMGdyaWxsZWQlMjBmaXNofGVufDB8fHx8MTc2NTA0NjY0MHww&ixlib=rb-4.1.0&q=85"
-          alt="Congolese cuisine"
+          src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-NgrqBu5vUGjoZ2Ucn2TiVQouNcG7kuk3YtF-uT7xPbJvKl-dxLz4Z2ZvM7ki0rJAGhwVUGOfBTeUylvh9fChVcqnvcgaQjDvj28cDPkMSaAewTWuzQRdF_aAcLoX5dyXIE_wuOZM6tyq=w1920-h1080-k-no"
+          alt="La Congolaise - Restaurant Congolais"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-jungle/90 via-jungle/70 to-transparent" />
