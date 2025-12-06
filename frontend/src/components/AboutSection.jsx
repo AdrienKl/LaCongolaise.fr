@@ -40,13 +40,8 @@ export const AboutSection = () => {
             </div>
           </div>
           
-          {/* Text Content */}
-          <div className="space-y-8 flex flex-col justify-center">
-            {/* Decorative accent */}
-            <div className="font-accent text-4xl text-terracotta text-center">
-              "Bienvenue chez nous!"
-            </div>
-          </div>
+          {/* Empty space for balance */}
+          <div className="hidden lg:block"></div>
         </div>
       </div>
     </section>
