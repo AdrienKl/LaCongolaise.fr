@@ -5,6 +5,7 @@ const translations = {
     // Navigation
     home: 'Accueil',
     about: 'À propos',
+    menu: 'Notre carte',
     location: 'Nous trouver',
     reviews: 'Avis',
     
