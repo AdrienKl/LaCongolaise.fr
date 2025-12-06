@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
-import { Clock, MapPin, Phone, Utensils, ShoppingBag, Truck } from 'lucide-react';
+import { Clock, MapPin, Phone, Utensils, ShoppingBag } from 'lucide-react';
 import { Card } from './ui/card';
 
 export const InfoSection = () => {
