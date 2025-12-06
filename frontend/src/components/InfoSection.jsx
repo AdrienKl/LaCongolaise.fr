@@ -64,13 +64,6 @@ export const InfoSection = () => {
                 </div>
                 <span className="text-slate font-medium">{t('takeaway')}</span>
               </div>
-              
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 bg-terracotta/10 rounded-full flex items-center justify-center">
-                  <Truck className="w-5 h-5 text-terracotta" />
-                </div>
-                <span className="text-slate font-medium">{t('delivery')}</span>
-              </div>
             </div>
           </Card>
 
