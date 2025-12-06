@@ -41,24 +41,9 @@ export const AboutSection = () => {
           </div>
           
           {/* Text Content */}
-          <div className="space-y-8">
-            <div>
-              <p className="text-slate leading-relaxed mb-4">
-                {t('aboutText1')}
-              </p>
-              <p className="text-olive leading-relaxed">
-                {t('aboutText2')}
-              </p>
-            </div>
-            
-            <div className="bg-sand/50 rounded-2xl p-6">
-              <p className="text-slate leading-relaxed">
-                {t('cuisineText')}
-              </p>
-            </div>
-            
+          <div className="space-y-8 flex flex-col justify-center">
             {/* Decorative accent */}
-            <div className="font-accent text-3xl text-terracotta">
+            <div className="font-accent text-4xl text-terracotta text-center">
               "Bienvenue chez nous!"
             </div>
           </div>
