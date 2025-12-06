@@ -77,6 +77,7 @@ const translations = {
     // Navigation
     home: 'Home',
     about: 'About',
+    menu: 'Our Menu',
     location: 'Find Us',
     reviews: 'Reviews',
     
