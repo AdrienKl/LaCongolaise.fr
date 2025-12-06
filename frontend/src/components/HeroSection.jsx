@@ -60,7 +60,7 @@ export const HeroSection = ({ stats }) => {
               <span className="font-bold">10-20 €</span> {t('perPerson')}
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 text-sand">
-              {t('dineIn')} • {t('takeaway')} • {t('delivery')}
+              {t('dineIn')} • {t('takeaway')}
             </div>
           </div>
           
