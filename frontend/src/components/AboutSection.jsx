@@ -43,7 +43,6 @@ export const AboutSection = () => {
           {/* Text Content */}
           <div className="space-y-8">
             <div>
-              <h3 className="font-heading text-2xl font-semibold text-terracotta mb-4">{t('ourStory')}</h3>
               <p className="text-slate leading-relaxed mb-4">
                 {t('aboutText1')}
               </p>
@@ -53,7 +52,6 @@ export const AboutSection = () => {
             </div>
             
             <div className="bg-sand/50 rounded-2xl p-6">
-              <h3 className="font-heading text-2xl font-semibold text-terracotta mb-4">{t('ourCuisine')}</h3>
               <p className="text-slate leading-relaxed">
                 {t('cuisineText')}
               </p>
