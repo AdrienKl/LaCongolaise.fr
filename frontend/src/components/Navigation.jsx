@@ -113,6 +113,12 @@ export const Navigation = () => {
             {t('about')}
           </button>
           <button 
+            onClick={() => scrollToSection('menu')}
+            className="text-2xl font-heading text-slate hover:text-terracotta transition-colors"
+          >
+            {t('menu')}
+          </button>
+          <button 
             onClick={() => scrollToSection('location')}
             className="text-2xl font-heading text-slate hover:text-terracotta transition-colors"
           >
