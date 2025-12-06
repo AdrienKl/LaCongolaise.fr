@@ -1,6 +1,7 @@
 import React from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 
+const ABOUT_IMAGE = "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzPmBxT3DDKQO7ckn4r7kpdqcNL0A3Uiul9XM_EiLB00KtfEOx9iOikCciQxILWjuXT96qPY-wZPUpUuP6U6q16W4rMRMG5jR-MSTvuuAbwqJ4nVMIgZh-TF0_LnoteFkXFzMzYvEFlgzQ=w1200-h1600-k-no";
 const MENU_IMAGE = "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwQTO73dSQ7TuE8xnNd2h4jPznaVyIcrlAuQhVZ5tY3wvm5Y0vSoCIhXRjaD9vE3wrnJGcMCnfYaOnN2YdrbDTGxGkvrOagLBAwiVPWOhK7N8Q02ngtehWkg5eHwMrDvMuslbR-ghYIplc=w1200-h1600-k-no";
 
 export const AboutSection = () => {
@@ -18,8 +19,8 @@ export const AboutSection = () => {
           {/* Single image centered */}
           <div className="flex justify-center">
             <img
-              src={MENU_IMAGE}
-              alt="La Congolaise"
+              src={ABOUT_IMAGE}
+              alt="La Congolaise - Restaurant"
               className="w-full max-w-2xl h-auto object-cover rounded-2xl shadow-warm"
             />
           </div>
