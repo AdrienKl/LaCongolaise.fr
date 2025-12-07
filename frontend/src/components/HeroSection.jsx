@@ -9,7 +9,7 @@ export const HeroSection = () => {
   return (
     <section 
       id="hero" 
-      className="relative min-h-screen flex items-center"
+      className="relative min-h-[75vh] flex items-center"
       data-testid="hero-section"
     >
       {/* Background Image */}
