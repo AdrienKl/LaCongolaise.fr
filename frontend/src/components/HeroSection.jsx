@@ -1,19 +1,10 @@
 import React from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
-import { MapPin, Phone, Star } from 'lucide-react';
+import { MapPin, Phone } from 'lucide-react';
 import { Button } from './ui/button';
 
-export const HeroSection = ({ stats }) => {
+export const HeroSection = () => {
   const { t } = useLanguage();
-  
-  const renderStars = (rating) => {
-    return [...Array(5)].map((_, i) => (
-      <Star
-        key={i}
-        className={`w-5 h-5 ${i < Math.round(rating) ? 'fill-golden text-golden' : 'text-earth/30'}`}
-      />
-    ));
-  };
 
   return (
     <section 
@@ -42,17 +33,6 @@ export const HeroSection = ({ stats }) => {
             {t('restaurantName')}
           </h1>
           <p className="text-xl text-sand/90 mb-8">{t('tagline')}</p>
-          
-          {/* Rating */}
-          <div className="flex items-center gap-4 mb-8" data-testid="hero-rating">
-            <div className="flex">
-              {renderStars(stats.average_rating)}
-            </div>
-            <span className="text-sand font-medium">
-              {stats.average_rating > 0 ? stats.average_rating.toFixed(1) : '0'} 
-              <span className="text-sand/70 ml-1">({stats.total_reviews} {stats.total_reviews === 1 ? t('review') : t('reviewsPlural')})</span>
-            </span>
-          </div>
           
           {/* Price & Services */}
           <div className="flex flex-wrap gap-4 mb-8">
